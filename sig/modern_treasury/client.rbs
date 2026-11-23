@@ -60,6 +60,8 @@ module ModernTreasury
 
     attr_reader payment_references: ModernTreasury::Resources::PaymentReferences
 
+    attr_reader payment_requests: ModernTreasury::Resources::PaymentRequests
+
     attr_reader returns: ModernTreasury::Resources::Returns
 
     attr_reader transactions: ModernTreasury::Resources::Transactions
