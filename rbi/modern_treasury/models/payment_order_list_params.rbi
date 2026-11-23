@@ -80,6 +80,12 @@ module ModernTreasury
       sig { params(originating_account_id: String).void }
       attr_writer :originating_account_id
 
+      sig { returns(T.nilable(String)) }
+      attr_reader :payment_request_id
+
+      sig { params(payment_request_id: String).void }
+      attr_writer :payment_request_id
+
       sig { returns(T.nilable(Integer)) }
       attr_reader :per_page
 
@@ -171,6 +177,7 @@ module ModernTreasury
           external_id: String,
           metadata: T::Hash[Symbol, String],
           originating_account_id: String,
+          payment_request_id: String,
           per_page: Integer,
           priority: ModernTreasury::PaymentOrderListParams::Priority::OrSymbol,
           process_after_end: Time,
@@ -200,6 +207,7 @@ module ModernTreasury
         # parameters.
         metadata: nil,
         originating_account_id: nil,
+        payment_request_id: nil,
         per_page: nil,
         # Either `normal` or `high`. For ACH and EFT payments, `high` represents a
         # same-day ACH or EFT transfer, respectively. For check payments, `high` can mean
@@ -232,6 +240,7 @@ module ModernTreasury
             external_id: String,
             metadata: T::Hash[Symbol, String],
             originating_account_id: String,
+            payment_request_id: String,
             per_page: Integer,
             priority:
               ModernTreasury::PaymentOrderListParams::Priority::OrSymbol,
