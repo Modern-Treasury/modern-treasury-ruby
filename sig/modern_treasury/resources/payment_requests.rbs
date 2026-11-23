@@ -1,0 +1,46 @@
+module ModernTreasury
+  module Resources
+    class PaymentRequests
+      def retrieve: (
+        String id,
+        ?request_options: ModernTreasury::request_opts
+      ) -> ModernTreasury::PaymentRequest
+
+      def update: (
+        String id,
+        status: ModernTreasury::Models::PaymentRequestUpdateParams::status,
+        ?request_options: ModernTreasury::request_opts
+      ) -> ModernTreasury::PaymentRequest
+
+      def list: (
+        ?id: String,
+        ?after_cursor: String?,
+        ?created_at_end: Time,
+        ?created_at_start: Time,
+        ?internal_account_id: String,
+        ?per_page: Integer,
+        ?status: ModernTreasury::Models::PaymentRequestListParams::status,
+        ?type: ModernTreasury::Models::PaymentRequestListParams::type_,
+        ?request_options: ModernTreasury::request_opts
+      ) -> ModernTreasury::Internal::Page[ModernTreasury::PaymentRequest]
+
+      def cancel_simulation: (
+        String id,
+        status: ModernTreasury::Models::PaymentRequestCancelSimulationParams::status,
+        ?request_options: ModernTreasury::request_opts
+      ) -> ModernTreasury::PaymentRequest
+
+      def simulate: (
+        amount: Integer,
+        internal_account_id: String,
+        requesting_account_number: String,
+        requesting_party_name: String,
+        requesting_routing_number: String,
+        ?description: String?,
+        ?request_options: ModernTreasury::request_opts
+      ) -> ModernTreasury::PaymentRequest
+
+      def initialize: (client: ModernTreasury::Client) -> void
+    end
+  end
+end

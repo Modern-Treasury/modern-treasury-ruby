@@ -93,6 +93,9 @@ module ModernTreasury
     # @return [ModernTreasury::Resources::PaymentReferences]
     attr_reader :payment_references
 
+    # @return [ModernTreasury::Resources::PaymentRequests]
+    attr_reader :payment_requests
+
     # @return [ModernTreasury::Resources::Returns]
     attr_reader :returns
 
@@ -273,6 +276,7 @@ module ModernTreasury
       @payment_flows = ModernTreasury::Resources::PaymentFlows.new(client: self)
       @payment_orders = ModernTreasury::Resources::PaymentOrders.new(client: self)
       @payment_references = ModernTreasury::Resources::PaymentReferences.new(client: self)
+      @payment_requests = ModernTreasury::Resources::PaymentRequests.new(client: self)
       @returns = ModernTreasury::Resources::Returns.new(client: self)
       @transactions = ModernTreasury::Resources::Transactions.new(client: self)
       @validations = ModernTreasury::Resources::Validations.new(client: self)
