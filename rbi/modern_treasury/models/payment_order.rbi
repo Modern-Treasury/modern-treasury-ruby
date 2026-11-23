@@ -207,6 +207,9 @@ module ModernTreasury
       sig { returns(T.nilable(String)) }
       attr_accessor :originating_secondary_party_name
 
+      sig { returns(T.nilable(String)) }
+      attr_accessor :payment_request_id
+
       # Either `normal` or `high`. For ACH and EFT payments, `high` represents a
       # same-day ACH or EFT transfer, respectively. For check payments, `high` can mean
       # an overnight check rather than standard mail.
@@ -388,6 +391,7 @@ module ModernTreasury
             ),
           originating_party_name: T.nilable(String),
           originating_secondary_party_name: T.nilable(String),
+          payment_request_id: T.nilable(String),
           priority: ModernTreasury::PaymentOrder::Priority::OrSymbol,
           process_after: T.nilable(Time),
           purpose: T.nilable(String),
@@ -508,6 +512,7 @@ module ModernTreasury
         # check signatures where the originating party wishes to retain their company's
         # display name but use an employee's name for the signature.
         originating_secondary_party_name:,
+        payment_request_id:,
         # Either `normal` or `high`. For ACH and EFT payments, `high` represents a
         # same-day ACH or EFT transfer, respectively. For check payments, `high` can mean
         # an overnight check rather than standard mail.
@@ -622,6 +627,7 @@ module ModernTreasury
               T.nilable(ModernTreasury::PaymentOrder::OriginatingPartyAddress),
             originating_party_name: T.nilable(String),
             originating_secondary_party_name: T.nilable(String),
+            payment_request_id: T.nilable(String),
             priority: ModernTreasury::PaymentOrder::Priority::TaggedSymbol,
             process_after: T.nilable(Time),
             purpose: T.nilable(String),

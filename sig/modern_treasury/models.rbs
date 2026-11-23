@@ -405,6 +405,18 @@ module ModernTreasury
 
   class PaymentReferenceRetrieveParams = ModernTreasury::Models::PaymentReferenceRetrieveParams
 
+  class PaymentRequest = ModernTreasury::Models::PaymentRequest
+
+  class PaymentRequestCancelSimulationParams = ModernTreasury::Models::PaymentRequestCancelSimulationParams
+
+  class PaymentRequestListParams = ModernTreasury::Models::PaymentRequestListParams
+
+  class PaymentRequestRetrieveParams = ModernTreasury::Models::PaymentRequestRetrieveParams
+
+  class PaymentRequestSimulateParams = ModernTreasury::Models::PaymentRequestSimulateParams
+
+  class PaymentRequestUpdateParams = ModernTreasury::Models::PaymentRequestUpdateParams
+
   class PingResponse = ModernTreasury::Models::PingResponse
 
   class ReconciliationRule = ModernTreasury::Models::ReconciliationRule

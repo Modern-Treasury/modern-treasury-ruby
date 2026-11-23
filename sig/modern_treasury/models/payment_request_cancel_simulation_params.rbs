@@ -1,0 +1,41 @@
+module ModernTreasury
+  module Models
+    type payment_request_cancel_simulation_params =
+      {
+        id: String,
+        status: ModernTreasury::Models::PaymentRequestCancelSimulationParams::status
+      }
+      & ModernTreasury::Internal::Type::request_parameters
+
+    class PaymentRequestCancelSimulationParams < ModernTreasury::Internal::Type::BaseModel
+      extend ModernTreasury::Internal::Type::RequestParameters::Converter
+      include ModernTreasury::Internal::Type::RequestParameters
+
+      attr_accessor id: String
+
+      attr_accessor status: ModernTreasury::Models::PaymentRequestCancelSimulationParams::status
+
+      def initialize: (
+        id: String,
+        status: ModernTreasury::Models::PaymentRequestCancelSimulationParams::status,
+        ?request_options: ModernTreasury::request_opts
+      ) -> void
+
+      def to_hash: -> {
+        id: String,
+        status: ModernTreasury::Models::PaymentRequestCancelSimulationParams::status,
+        request_options: ModernTreasury::RequestOptions
+      }
+
+      type status = :cancelled
+
+      module Status
+        extend ModernTreasury::Internal::Type::Enum
+
+        CANCELLED: :cancelled
+
+        def self?.values: -> ::Array[ModernTreasury::Models::PaymentRequestCancelSimulationParams::status]
+      end
+    end
+  end
+end

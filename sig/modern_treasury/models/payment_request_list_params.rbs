@@ -1,0 +1,102 @@
+module ModernTreasury
+  module Models
+    type payment_request_list_params =
+      {
+        id: String,
+        after_cursor: String?,
+        created_at_end: Time,
+        created_at_start: Time,
+        internal_account_id: String,
+        per_page: Integer,
+        status: ModernTreasury::Models::PaymentRequestListParams::status,
+        type: ModernTreasury::Models::PaymentRequestListParams::type_
+      }
+      & ModernTreasury::Internal::Type::request_parameters
+
+    class PaymentRequestListParams < ModernTreasury::Internal::Type::BaseModel
+      extend ModernTreasury::Internal::Type::RequestParameters::Converter
+      include ModernTreasury::Internal::Type::RequestParameters
+
+      attr_reader id: String?
+
+      def id=: (String) -> String
+
+      attr_accessor after_cursor: String?
+
+      attr_reader created_at_end: Time?
+
+      def created_at_end=: (Time) -> Time
+
+      attr_reader created_at_start: Time?
+
+      def created_at_start=: (Time) -> Time
+
+      attr_reader internal_account_id: String?
+
+      def internal_account_id=: (String) -> String
+
+      attr_reader per_page: Integer?
+
+      def per_page=: (Integer) -> Integer
+
+      attr_reader status: ModernTreasury::Models::PaymentRequestListParams::status?
+
+      def status=: (
+        ModernTreasury::Models::PaymentRequestListParams::status
+      ) -> ModernTreasury::Models::PaymentRequestListParams::status
+
+      attr_reader type: ModernTreasury::Models::PaymentRequestListParams::type_?
+
+      def type=: (
+        ModernTreasury::Models::PaymentRequestListParams::type_
+      ) -> ModernTreasury::Models::PaymentRequestListParams::type_
+
+      def initialize: (
+        ?id: String,
+        ?after_cursor: String?,
+        ?created_at_end: Time,
+        ?created_at_start: Time,
+        ?internal_account_id: String,
+        ?per_page: Integer,
+        ?status: ModernTreasury::Models::PaymentRequestListParams::status,
+        ?type: ModernTreasury::Models::PaymentRequestListParams::type_,
+        ?request_options: ModernTreasury::request_opts
+      ) -> void
+
+      def to_hash: -> {
+        id: String,
+        after_cursor: String?,
+        created_at_end: Time,
+        created_at_start: Time,
+        internal_account_id: String,
+        per_page: Integer,
+        status: ModernTreasury::Models::PaymentRequestListParams::status,
+        type: ModernTreasury::Models::PaymentRequestListParams::type_,
+        request_options: ModernTreasury::RequestOptions
+      }
+
+      type status = :approved | :cancelled | :declined | :pending
+
+      module Status
+        extend ModernTreasury::Internal::Type::Enum
+
+        APPROVED: :approved
+        CANCELLED: :cancelled
+        DECLINED: :declined
+        PENDING: :pending
+
+        def self?.values: -> ::Array[ModernTreasury::Models::PaymentRequestListParams::status]
+      end
+
+      type type_ = :wire
+
+      module Type
+        extend ModernTreasury::Internal::Type::Enum
+
+        WIRE: :wire
+
+        def self?.values: -> ::Array[ModernTreasury::Models::PaymentRequestListParams::type_]
+      end
+    end
+  end
+end

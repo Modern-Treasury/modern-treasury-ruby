@@ -12,6 +12,7 @@ module ModernTreasury
         external_id: String,
         metadata: ::Hash[Symbol, String],
         originating_account_id: String,
+        payment_request_id: String,
         per_page: Integer,
         priority: ModernTreasury::Models::PaymentOrderListParams::priority,
         process_after_end: Time,
@@ -67,6 +68,10 @@ module ModernTreasury
 
       def originating_account_id=: (String) -> String
 
+      attr_reader payment_request_id: String?
+
+      def payment_request_id=: (String) -> String
+
       attr_reader per_page: Integer?
 
       def per_page=: (Integer) -> Integer
@@ -116,6 +121,7 @@ module ModernTreasury
         ?external_id: String,
         ?metadata: ::Hash[Symbol, String],
         ?originating_account_id: String,
+        ?payment_request_id: String,
         ?per_page: Integer,
         ?priority: ModernTreasury::Models::PaymentOrderListParams::priority,
         ?process_after_end: Time,
@@ -138,6 +144,7 @@ module ModernTreasury
         external_id: String,
         metadata: ::Hash[Symbol, String],
         originating_account_id: String,
+        payment_request_id: String,
         per_page: Integer,
         priority: ModernTreasury::Models::PaymentOrderListParams::priority,
         process_after_end: Time,
