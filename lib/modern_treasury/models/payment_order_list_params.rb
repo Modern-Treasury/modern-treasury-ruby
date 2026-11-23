@@ -64,6 +64,11 @@ module ModernTreasury
       #   @return [String, nil]
       optional :originating_account_id, String
 
+      # @!attribute payment_request_id
+      #
+      #   @return [String, nil]
+      optional :payment_request_id, String
+
       # @!attribute per_page
       #
       #   @return [Integer, nil]
@@ -111,7 +116,7 @@ module ModernTreasury
       #   @return [Symbol, ModernTreasury::Models::PaymentOrderListParams::Type, nil]
       optional :type, enum: -> { ModernTreasury::PaymentOrderListParams::Type }
 
-      # @!method initialize(after_cursor: nil, counterparty_id: nil, created_at_end: nil, created_at_start: nil, direction: nil, effective_date_end: nil, effective_date_start: nil, external_id: nil, metadata: nil, originating_account_id: nil, per_page: nil, priority: nil, process_after_end: nil, process_after_start: nil, reference_number: nil, status: nil, transaction_id: nil, type: nil, request_options: {})
+      # @!method initialize(after_cursor: nil, counterparty_id: nil, created_at_end: nil, created_at_start: nil, direction: nil, effective_date_end: nil, effective_date_start: nil, external_id: nil, metadata: nil, originating_account_id: nil, payment_request_id: nil, per_page: nil, priority: nil, process_after_end: nil, process_after_start: nil, reference_number: nil, status: nil, transaction_id: nil, type: nil, request_options: {})
       #   Some parameter documentations has been truncated, see
       #   {ModernTreasury::Models::PaymentOrderListParams} for more details.
       #
@@ -134,6 +139,8 @@ module ModernTreasury
       #   @param metadata [Hash{Symbol=>String}] For example, if you want to query for records with metadata key `Type` and value
       #
       #   @param originating_account_id [String]
+      #
+      #   @param payment_request_id [String]
       #
       #   @param per_page [Integer]
       #

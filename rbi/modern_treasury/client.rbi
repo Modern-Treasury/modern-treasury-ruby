@@ -88,6 +88,9 @@ module ModernTreasury
     sig { returns(ModernTreasury::Resources::PaymentReferences) }
     attr_reader :payment_references
 
+    sig { returns(ModernTreasury::Resources::PaymentRequests) }
+    attr_reader :payment_requests
+
     sig { returns(ModernTreasury::Resources::Returns) }
     attr_reader :returns
 

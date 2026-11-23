@@ -1,0 +1,51 @@
+module ModernTreasury
+  module Models
+    type payment_request_simulate_params =
+      {
+        amount: Integer,
+        internal_account_id: String,
+        requesting_account_number: String,
+        requesting_party_name: String,
+        requesting_routing_number: String,
+        description: String?
+      }
+      & ModernTreasury::Internal::Type::request_parameters
+
+    class PaymentRequestSimulateParams < ModernTreasury::Internal::Type::BaseModel
+      extend ModernTreasury::Internal::Type::RequestParameters::Converter
+      include ModernTreasury::Internal::Type::RequestParameters
+
+      attr_accessor amount: Integer
+
+      attr_accessor internal_account_id: String
+
+      attr_accessor requesting_account_number: String
+
+      attr_accessor requesting_party_name: String
+
+      attr_accessor requesting_routing_number: String
+
+      attr_accessor description: String?
+
+      def initialize: (
+        amount: Integer,
+        internal_account_id: String,
+        requesting_account_number: String,
+        requesting_party_name: String,
+        requesting_routing_number: String,
+        ?description: String?,
+        ?request_options: ModernTreasury::request_opts
+      ) -> void
+
+      def to_hash: -> {
+        amount: Integer,
+        internal_account_id: String,
+        requesting_account_number: String,
+        requesting_party_name: String,
+        requesting_routing_number: String,
+        description: String?,
+        request_options: ModernTreasury::RequestOptions
+      }
+    end
+  end
+end

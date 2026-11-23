@@ -1,0 +1,104 @@
+module ModernTreasury
+  module Models
+    type payment_request =
+      {
+        id: String,
+        amount: Integer,
+        created_at: Time,
+        currency: ModernTreasury::Models::currency,
+        description: String?,
+        internal_account_id: String,
+        live_mode: bool,
+        object: String,
+        payment_type: ModernTreasury::Models::PaymentRequest::payment_type,
+        requesting_party_name: String,
+        requesting_routing_number: String,
+        status: ModernTreasury::Models::PaymentRequest::status,
+        updated_at: Time
+      }
+
+    class PaymentRequest < ModernTreasury::Internal::Type::BaseModel
+      attr_accessor id: String
+
+      attr_accessor amount: Integer
+
+      attr_accessor created_at: Time
+
+      attr_accessor currency: ModernTreasury::Models::currency
+
+      attr_accessor description: String?
+
+      attr_accessor internal_account_id: String
+
+      attr_accessor live_mode: bool
+
+      attr_accessor object: String
+
+      attr_accessor payment_type: ModernTreasury::Models::PaymentRequest::payment_type
+
+      attr_accessor requesting_party_name: String
+
+      attr_accessor requesting_routing_number: String
+
+      attr_accessor status: ModernTreasury::Models::PaymentRequest::status
+
+      attr_accessor updated_at: Time
+
+      def initialize: (
+        id: String,
+        amount: Integer,
+        created_at: Time,
+        currency: ModernTreasury::Models::currency,
+        description: String?,
+        internal_account_id: String,
+        live_mode: bool,
+        object: String,
+        payment_type: ModernTreasury::Models::PaymentRequest::payment_type,
+        requesting_party_name: String,
+        requesting_routing_number: String,
+        status: ModernTreasury::Models::PaymentRequest::status,
+        updated_at: Time
+      ) -> void
+
+      def to_hash: -> {
+        id: String,
+        amount: Integer,
+        created_at: Time,
+        currency: ModernTreasury::Models::currency,
+        description: String?,
+        internal_account_id: String,
+        live_mode: bool,
+        object: String,
+        payment_type: ModernTreasury::Models::PaymentRequest::payment_type,
+        requesting_party_name: String,
+        requesting_routing_number: String,
+        status: ModernTreasury::Models::PaymentRequest::status,
+        updated_at: Time
+      }
+
+      type payment_type = :wire | :rtp
+
+      module PaymentType
+        extend ModernTreasury::Internal::Type::Enum
+
+        WIRE: :wire
+        RTP: :rtp
+
+        def self?.values: -> ::Array[ModernTreasury::Models::PaymentRequest::payment_type]
+      end
+
+      type status = :approved | :cancelled | :declined | :pending
+
+      module Status
+        extend ModernTreasury::Internal::Type::Enum
+
+        APPROVED: :approved
+        CANCELLED: :cancelled
+        DECLINED: :declined
+        PENDING: :pending
+
+        def self?.values: -> ::Array[ModernTreasury::Models::PaymentRequest::status]
+      end
+    end
+  end
+end
