@@ -28,6 +28,7 @@ module ModernTreasury
         originating_party_address: ModernTreasury::PaymentOrderCreateParams::OriginatingPartyAddress?,
         originating_party_name: String?,
         originating_secondary_party_name: String?,
+        payment_request_id: String,
         priority: ModernTreasury::Models::PaymentOrderCreateParams::priority,
         process_after: Time?,
         purpose: String?,
@@ -137,6 +138,10 @@ module ModernTreasury
 
       attr_accessor originating_secondary_party_name: String?
 
+      attr_reader payment_request_id: String?
+
+      def payment_request_id=: (String) -> String
+
       attr_reader priority: ModernTreasury::Models::PaymentOrderCreateParams::priority?
 
       def priority=: (
@@ -220,6 +225,7 @@ module ModernTreasury
         ?originating_party_address: ModernTreasury::PaymentOrderCreateParams::OriginatingPartyAddress?,
         ?originating_party_name: String?,
         ?originating_secondary_party_name: String?,
+        ?payment_request_id: String,
         ?priority: ModernTreasury::Models::PaymentOrderCreateParams::priority,
         ?process_after: Time?,
         ?purpose: String?,
@@ -268,6 +274,7 @@ module ModernTreasury
         originating_party_address: ModernTreasury::PaymentOrderCreateParams::OriginatingPartyAddress?,
         originating_party_name: String?,
         originating_secondary_party_name: String?,
+        payment_request_id: String,
         priority: ModernTreasury::Models::PaymentOrderCreateParams::priority,
         process_after: Time?,
         purpose: String?,
