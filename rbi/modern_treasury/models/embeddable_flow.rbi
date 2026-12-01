@@ -189,6 +189,11 @@ module ModernTreasury
                 :individual,
                 ModernTreasury::EmbeddableFlow::Options::UnionMember0::Type::TaggedSymbol
               )
+            BUSINESS =
+              T.let(
+                :business,
+                ModernTreasury::EmbeddableFlow::Options::UnionMember0::Type::TaggedSymbol
+              )
 
             sig do
               override.returns(

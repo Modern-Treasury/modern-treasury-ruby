@@ -102,12 +102,13 @@ module ModernTreasury
             return_url: String
           }
 
-          type type_ = :individual
+          type type_ = :individual | :business
 
           module Type
             extend ModernTreasury::Internal::Type::Enum
 
             INDIVIDUAL: :individual
+            BUSINESS: :business
 
             def self?.values: -> ::Array[ModernTreasury::Models::EmbeddableFlow::Options::UnionMember0::type_]
           end

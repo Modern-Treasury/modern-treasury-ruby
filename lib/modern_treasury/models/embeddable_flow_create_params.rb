@@ -194,6 +194,7 @@ module ModernTreasury
             extend ModernTreasury::Internal::Type::Enum
 
             INDIVIDUAL = :individual
+            BUSINESS = :business
 
             # @!method self.values
             #   @return [Array<Symbol>]
