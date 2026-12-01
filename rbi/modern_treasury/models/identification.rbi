@@ -585,6 +585,8 @@ module ModernTreasury
           T.let(:uz_pin, ModernTreasury::Identification::IDType::TaggedSymbol)
         VG_CRN =
           T.let(:vg_crn, ModernTreasury::Identification::IDType::TaggedSymbol)
+        VISA =
+          T.let(:visa, ModernTreasury::Identification::IDType::TaggedSymbol)
         VN_TIN =
           T.let(:vn_tin, ModernTreasury::Identification::IDType::TaggedSymbol)
         XK_FN =

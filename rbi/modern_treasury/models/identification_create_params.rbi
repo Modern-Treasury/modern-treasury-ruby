@@ -1242,6 +1242,11 @@ module ModernTreasury
             :vg_crn,
             ModernTreasury::IdentificationCreateParams::IDType::TaggedSymbol
           )
+        VISA =
+          T.let(
+            :visa,
+            ModernTreasury::IdentificationCreateParams::IDType::TaggedSymbol
+          )
         VN_TIN =
           T.let(
             :vn_tin,
