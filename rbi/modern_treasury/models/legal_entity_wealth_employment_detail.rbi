@@ -596,11 +596,6 @@ module ModernTreasury
             :manufacturing,
             ModernTreasury::LegalEntityWealthEmploymentDetail::Occupation::TaggedSymbol
           )
-        OTHER =
-          T.let(
-            :other,
-            ModernTreasury::LegalEntityWealthEmploymentDetail::Occupation::TaggedSymbol
-          )
         SALES =
           T.let(
             :sales,
