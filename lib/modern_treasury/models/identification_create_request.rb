@@ -287,6 +287,7 @@ module ModernTreasury
         UZ_INN = :uz_inn
         UZ_PIN = :uz_pin
         VG_CRN = :vg_crn
+        VISA = :visa
         VN_TIN = :vn_tin
         XK_FN = :xk_fn
         ZA_TRN = :za_trn
