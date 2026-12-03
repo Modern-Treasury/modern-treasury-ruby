@@ -251,7 +251,6 @@ module ModernTreasury
         HEALTHCARE = :healthcare
         LEGAL_SERVICES = :legal_services
         MANUFACTURING = :manufacturing
-        OTHER = :other
         SALES = :sales
         SCIENCE_ENGINEERING = :science_engineering
         TECHNOLOGY = :technology
