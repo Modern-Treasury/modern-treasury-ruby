@@ -34,7 +34,7 @@ module ModernTreasury
 
       # @!attribute vendor_code_type
       #   The type of `vendor_code` being reported. Can be one of `bai2`, `bankprov`,
-      #   `bnk_dev`, `cleartouch`, `currencycloud`, `cross_river`, `dwolla`, `evolve`,
+      #   `bnk_dev`, `cleartouch`, `currencycloud`, `cross_river`, `dwolla`,
       #   `goldman_sachs`, `iso20022`, `jpmc`, `mx`, `silvergate`, `swift`, `us_bank`, or
       #   others.
       #
