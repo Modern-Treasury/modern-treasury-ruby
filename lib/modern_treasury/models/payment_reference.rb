@@ -198,6 +198,7 @@ module ModernTreasury
         RETURN = :return
         INCOMING_PAYMENT_DETAIL = :incoming_payment_detail
         TRANSACTION = :transaction
+        PAYMENT_REQUEST = :payment_request
 
         # @!method self.values
         #   @return [Array<Symbol>]
