@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.34.0](https://github.com/Modern-Treasury/modern-treasury-ruby/compare/v0.33.0...v0.34.0) (2026-12-03)
+
+
+### Features
+
+* Merge pull request [#149](https://github.com/Modern-Treasury/modern-treasury-ruby/issues/149) from Modern-Treasury/devin/1796323361-sdk-source-pr-links (Modern-Treasury/stainless@9e6005e22432) ([2d1d277](https://github.com/Modern-Treasury/modern-treasury-ruby/commit/2d1d277bca8eeb2a9186e700b6fb6a6ff69269ed))
+* OpenAPI Sync: 7 schemas (7 modified) (Modern-Treasury/stainless[#147](https://github.com/Modern-Treasury/modern-treasury-ruby/issues/147)) ([8c75b73](https://github.com/Modern-Treasury/modern-treasury-ruby/commit/8c75b73fd02ef1aa07a8ae0f8454bba3c902e58c))
+
 ## [0.33.0](https://github.com/Modern-Treasury/modern-treasury-ruby/compare/v0.32.0...v0.33.0) (2026-12-03)
 
 
