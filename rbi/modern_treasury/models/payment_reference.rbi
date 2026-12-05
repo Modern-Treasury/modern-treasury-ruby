@@ -643,6 +643,11 @@ module ModernTreasury
             :transaction,
             ModernTreasury::PaymentReference::ReferenceableType::TaggedSymbol
           )
+        PAYMENT_REQUEST =
+          T.let(
+            :payment_request,
+            ModernTreasury::PaymentReference::ReferenceableType::TaggedSymbol
+          )
 
         sig do
           override.returns(
