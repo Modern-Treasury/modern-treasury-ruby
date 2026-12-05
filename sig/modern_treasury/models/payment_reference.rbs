@@ -261,6 +261,7 @@ module ModernTreasury
         | :return
         | :incoming_payment_detail
         | :transaction
+        | :payment_request
 
       module ReferenceableType
         extend ModernTreasury::Internal::Type::Enum
@@ -270,6 +271,7 @@ module ModernTreasury
         RETURN: :return
         INCOMING_PAYMENT_DETAIL: :incoming_payment_detail
         TRANSACTION: :transaction
+        PAYMENT_REQUEST: :payment_request
 
         def self?.values: -> ::Array[ModernTreasury::Models::PaymentReference::referenceable_type]
       end
