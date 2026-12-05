@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.35.0](https://github.com/Modern-Treasury/modern-treasury-ruby/compare/v0.34.0...v0.35.0) (2026-12-05)
+
+
+### Features
+
+* Link SDK regen commits to stainless with full URLs ([stainless PR 151](https://github.com/Modern-Treasury/stainless/pull/151)) ([290acb3](https://github.com/Modern-Treasury/modern-treasury-ruby/commit/290acb35734624f5a4ed21576d54531f3816cb99))
+* OpenAPI Sync: 1 schema (1 modified) ([stainless PR 152](https://github.com/Modern-Treasury/stainless/pull/152)) ([e3269eb](https://github.com/Modern-Treasury/modern-treasury-ruby/commit/e3269ebbf334b6ed5b3f4d199d76ef5b7cb6452a))
+
 ## [0.34.0](https://github.com/Modern-Treasury/modern-treasury-ruby/compare/v0.33.0...v0.34.0) (2026-12-03)
 
 
