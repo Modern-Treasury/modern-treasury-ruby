@@ -174,7 +174,7 @@ module ModernTreasury
         optional :last_name, String, nil?: true
 
         # @!attribute legal_entity_associations
-        #   The legal entity associations and its child legal entities.
+        #   Associations linking this business to individual children.
         #
         #   @return [Array<ModernTreasury::Models::LegalEntityAssociationInlineCreate>, nil]
         optional :legal_entity_associations,
@@ -375,7 +375,7 @@ module ModernTreasury
         #
         #   @param last_name [String, nil] An individual's last name.
         #
-        #   @param legal_entity_associations [Array<ModernTreasury::Models::LegalEntityAssociationInlineCreate>, nil] The legal entity associations and its child legal entities.
+        #   @param legal_entity_associations [Array<ModernTreasury::Models::LegalEntityAssociationInlineCreate>, nil] Associations linking this business to individual children.
         #
         #   @param legal_entity_type [Symbol, ModernTreasury::Models::ConnectionLegalEntityCreateParams::LegalEntity::LegalEntityType] The type of legal entity.
         #

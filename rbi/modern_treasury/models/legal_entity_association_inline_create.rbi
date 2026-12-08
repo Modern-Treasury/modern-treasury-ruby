@@ -20,7 +20,8 @@ module ModernTreasury
       end
       attr_accessor :relationship_types
 
-      # The child legal entity.
+      # A new individual legal entity to create inline. Do not include associations
+      # under the child.
       sig { returns(T.nilable(ModernTreasury::ChildLegalEntityCreate)) }
       attr_reader :child_legal_entity
 
@@ -29,7 +30,7 @@ module ModernTreasury
       end
       attr_writer :child_legal_entity
 
-      # The ID of the child legal entity.
+      # The ID of an existing individual legal entity.
       sig { returns(T.nilable(String)) }
       attr_reader :child_legal_entity_id
 
@@ -58,9 +59,10 @@ module ModernTreasury
       end
       def self.new(
         relationship_types:,
-        # The child legal entity.
+        # A new individual legal entity to create inline. Do not include associations
+        # under the child.
         child_legal_entity: nil,
-        # The ID of the child legal entity.
+        # The ID of an existing individual legal entity.
         child_legal_entity_id: nil,
         # The child entity's ownership percentage iff they are a beneficial owner.
         ownership_percentage: nil,

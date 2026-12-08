@@ -163,7 +163,7 @@ module ModernTreasury
       sig { returns(T.nilable(String)) }
       attr_accessor :last_name
 
-      # The legal entity associations and its child legal entities.
+      # Do not specify associations under a child legal entity.
       sig do
         returns(
           T.nilable(
@@ -173,7 +173,7 @@ module ModernTreasury
       end
       attr_accessor :legal_entity_associations
 
-      # The type of legal entity.
+      # The child legal entity type. Must be individual.
       sig do
         returns(
           T.nilable(
@@ -479,9 +479,9 @@ module ModernTreasury
         intended_use: nil,
         # An individual's last name.
         last_name: nil,
-        # The legal entity associations and its child legal entities.
+        # Do not specify associations under a child legal entity.
         legal_entity_associations: nil,
-        # The type of legal entity.
+        # The child legal entity type. Must be individual.
         legal_entity_type: nil,
         # The business's legal structure.
         legal_structure: nil,
@@ -768,7 +768,7 @@ module ModernTreasury
         end
       end
 
-      # The type of legal entity.
+      # The child legal entity type. Must be individual.
       module LegalEntityType
         extend ModernTreasury::Internal::Type::Enum
 
@@ -781,11 +781,6 @@ module ModernTreasury
           end
         OrSymbol = T.type_alias { T.any(Symbol, String) }
 
-        BUSINESS =
-          T.let(
-            :business,
-            ModernTreasury::ChildLegalEntityCreate::LegalEntityType::TaggedSymbol
-          )
         INDIVIDUAL =
           T.let(
             :individual,
