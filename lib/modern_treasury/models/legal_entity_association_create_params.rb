@@ -20,13 +20,14 @@ module ModernTreasury
                -> { ModernTreasury::Internal::Type::ArrayOf[enum: ModernTreasury::LegalEntityAssociationCreateParams::RelationshipType] }
 
       # @!attribute child_legal_entity
-      #   The child legal entity.
+      #   A new individual legal entity to create inline. Do not include associations
+      #   under the child.
       #
       #   @return [ModernTreasury::Models::ChildLegalEntityCreate, nil]
       optional :child_legal_entity, -> { ModernTreasury::ChildLegalEntityCreate }
 
       # @!attribute child_legal_entity_id
-      #   The ID of the child legal entity.
+      #   The ID of an existing individual legal entity.
       #
       #   @return [String, nil]
       optional :child_legal_entity_id, String
@@ -44,13 +45,16 @@ module ModernTreasury
       optional :title, String, nil?: true
 
       # @!method initialize(parent_legal_entity_id:, relationship_types:, child_legal_entity: nil, child_legal_entity_id: nil, ownership_percentage: nil, title: nil, request_options: {})
+      #   Some parameter documentations has been truncated, see
+      #   {ModernTreasury::Models::LegalEntityAssociationCreateParams} for more details.
+      #
       #   @param parent_legal_entity_id [String] The ID of the parent legal entity. This must be a business legal entity.
       #
       #   @param relationship_types [Array<Symbol, ModernTreasury::Models::LegalEntityAssociationCreateParams::RelationshipType>]
       #
-      #   @param child_legal_entity [ModernTreasury::Models::ChildLegalEntityCreate] The child legal entity.
+      #   @param child_legal_entity [ModernTreasury::Models::ChildLegalEntityCreate] A new individual legal entity to create inline. Do not include associations unde
       #
-      #   @param child_legal_entity_id [String] The ID of the child legal entity.
+      #   @param child_legal_entity_id [String] The ID of an existing individual legal entity.
       #
       #   @param ownership_percentage [Integer, nil] The child entity's ownership percentage iff they are a beneficial owner.
       #

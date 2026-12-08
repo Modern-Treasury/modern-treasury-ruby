@@ -54,7 +54,7 @@ module ModernTreasury
       #
       # @param last_name [String, nil] An individual's last name.
       #
-      # @param legal_entity_associations [Array<ModernTreasury::Models::LegalEntityAssociationInlineCreate>, nil] The legal entity associations and its child legal entities.
+      # @param legal_entity_associations [Array<ModernTreasury::Models::LegalEntityAssociationInlineCreate>, nil] Associations linking this business to individual children.
       #
       # @param legal_structure [Symbol, ModernTreasury::Models::LegalEntityCreateParams::LegalStructure, nil] The business's legal structure.
       #

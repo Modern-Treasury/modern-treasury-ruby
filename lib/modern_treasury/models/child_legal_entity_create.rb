@@ -140,7 +140,7 @@ module ModernTreasury
       optional :last_name, String, nil?: true
 
       # @!attribute legal_entity_associations
-      #   The legal entity associations and its child legal entities.
+      #   Do not specify associations under a child legal entity.
       #
       #   @return [Array<ModernTreasury::Models::LegalEntityAssociationInlineCreate>, nil]
       optional :legal_entity_associations,
@@ -150,7 +150,7 @@ module ModernTreasury
                nil?: true
 
       # @!attribute legal_entity_type
-      #   The type of legal entity.
+      #   The child legal entity type. Must be individual.
       #
       #   @return [Symbol, ModernTreasury::Models::ChildLegalEntityCreate::LegalEntityType, nil]
       optional :legal_entity_type, enum: -> { ModernTreasury::ChildLegalEntityCreate::LegalEntityType }
@@ -335,9 +335,9 @@ module ModernTreasury
       #
       #   @param last_name [String, nil] An individual's last name.
       #
-      #   @param legal_entity_associations [Array<ModernTreasury::Models::LegalEntityAssociationInlineCreate>, nil] The legal entity associations and its child legal entities.
+      #   @param legal_entity_associations [Array<ModernTreasury::Models::LegalEntityAssociationInlineCreate>, nil] Do not specify associations under a child legal entity.
       #
-      #   @param legal_entity_type [Symbol, ModernTreasury::Models::ChildLegalEntityCreate::LegalEntityType] The type of legal entity.
+      #   @param legal_entity_type [Symbol, ModernTreasury::Models::ChildLegalEntityCreate::LegalEntityType] The child legal entity type. Must be individual.
       #
       #   @param legal_structure [Symbol, ModernTreasury::Models::ChildLegalEntityCreate::LegalStructure, nil] The business's legal structure.
       #
@@ -439,13 +439,12 @@ module ModernTreasury
         end
       end
 
-      # The type of legal entity.
+      # The child legal entity type. Must be individual.
       #
       # @see ModernTreasury::Models::ChildLegalEntityCreate#legal_entity_type
       module LegalEntityType
         extend ModernTreasury::Internal::Type::Enum
 
-        BUSINESS = :business
         INDIVIDUAL = :individual
 
         # @!method self.values
