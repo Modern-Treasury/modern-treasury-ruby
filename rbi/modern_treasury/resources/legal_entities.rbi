@@ -137,7 +137,7 @@ module ModernTreasury
         intended_use: nil,
         # An individual's last name.
         last_name: nil,
-        # The legal entity associations and its child legal entities.
+        # Associations linking this business to individual children.
         legal_entity_associations: nil,
         # The business's legal structure.
         legal_structure: nil,

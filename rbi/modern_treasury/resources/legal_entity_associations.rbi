@@ -22,9 +22,10 @@ module ModernTreasury
         # The ID of the parent legal entity. This must be a business legal entity.
         parent_legal_entity_id:,
         relationship_types:,
-        # The child legal entity.
+        # A new individual legal entity to create inline. Do not include associations
+        # under the child.
         child_legal_entity: nil,
-        # The ID of the child legal entity.
+        # The ID of an existing individual legal entity.
         child_legal_entity_id: nil,
         # The child entity's ownership percentage iff they are a beneficial owner.
         ownership_percentage: nil,
