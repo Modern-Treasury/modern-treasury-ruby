@@ -1105,7 +1105,7 @@ module ModernTreasury
         sig { returns(T.nilable(String)) }
         attr_accessor :last_name
 
-        # The legal entity associations and its child legal entities.
+        # Associations linking this business to individual children.
         sig do
           returns(
             T.nilable(
@@ -1444,7 +1444,7 @@ module ModernTreasury
           intended_use: nil,
           # An individual's last name.
           last_name: nil,
-          # The legal entity associations and its child legal entities.
+          # Associations linking this business to individual children.
           legal_entity_associations: nil,
           # The business's legal structure.
           legal_structure: nil,

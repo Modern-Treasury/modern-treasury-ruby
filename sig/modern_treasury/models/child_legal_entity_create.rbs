@@ -330,12 +330,11 @@ module ModernTreasury
         end
       end
 
-      type legal_entity_type = :business | :individual
+      type legal_entity_type = :individual
 
       module LegalEntityType
         extend ModernTreasury::Internal::Type::Enum
 
-        BUSINESS: :business
         INDIVIDUAL: :individual
 
         def self?.values: -> ::Array[ModernTreasury::Models::ChildLegalEntityCreate::legal_entity_type]
