@@ -415,6 +415,34 @@ module ModernTreasury
           end
           attr_accessor :type
 
+          # Prefills the business's legal name.
+          sig { returns(T.nilable(String)) }
+          attr_reader :business_name
+
+          sig { params(business_name: String).void }
+          attr_writer :business_name
+
+          # Prefills the individual's or business's email address.
+          sig { returns(T.nilable(String)) }
+          attr_reader :email
+
+          sig { params(email: String).void }
+          attr_writer :email
+
+          # Prefills the individual's first name.
+          sig { returns(T.nilable(String)) }
+          attr_reader :first_name
+
+          sig { params(first_name: String).void }
+          attr_writer :first_name
+
+          # Prefills the individual's last name.
+          sig { returns(T.nilable(String)) }
+          attr_reader :last_name
+
+          sig { params(last_name: String).void }
+          attr_writer :last_name
+
           # The URL you want your customer redirected to upon completing the flow. This must
           # be a valid HTTPS URL if set.
           sig { returns(T.nilable(String)) }
@@ -427,11 +455,23 @@ module ModernTreasury
             params(
               type:
                 ModernTreasury::EmbeddableFlowCreateParams::Options::UnionMember2::Type::OrSymbol,
+              business_name: String,
+              email: String,
+              first_name: String,
+              last_name: String,
               return_url: String
             ).returns(T.attached_class)
           end
           def self.new(
             type:,
+            # Prefills the business's legal name.
+            business_name: nil,
+            # Prefills the individual's or business's email address.
+            email: nil,
+            # Prefills the individual's first name.
+            first_name: nil,
+            # Prefills the individual's last name.
+            last_name: nil,
             # The URL you want your customer redirected to upon completing the flow. This must
             # be a valid HTTPS URL if set.
             return_url: nil
@@ -443,6 +483,10 @@ module ModernTreasury
               {
                 type:
                   ModernTreasury::EmbeddableFlowCreateParams::Options::UnionMember2::Type::OrSymbol,
+                business_name: String,
+                email: String,
+                first_name: String,
+                last_name: String,
                 return_url: String
               }
             )

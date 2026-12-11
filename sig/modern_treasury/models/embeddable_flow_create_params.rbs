@@ -169,11 +169,31 @@ module ModernTreasury
         type union_member2 =
           {
             type: ModernTreasury::Models::EmbeddableFlowCreateParams::Options::UnionMember2::type_,
+            business_name: String,
+            email: String,
+            first_name: String,
+            last_name: String,
             return_url: String
           }
 
         class UnionMember2 < ModernTreasury::Internal::Type::BaseModel
           attr_accessor type: ModernTreasury::Models::EmbeddableFlowCreateParams::Options::UnionMember2::type_
+
+          attr_reader business_name: String?
+
+          def business_name=: (String) -> String
+
+          attr_reader email: String?
+
+          def email=: (String) -> String
+
+          attr_reader first_name: String?
+
+          def first_name=: (String) -> String
+
+          attr_reader last_name: String?
+
+          def last_name=: (String) -> String
 
           attr_reader return_url: String?
 
@@ -181,11 +201,19 @@ module ModernTreasury
 
           def initialize: (
             type: ModernTreasury::Models::EmbeddableFlowCreateParams::Options::UnionMember2::type_,
+            ?business_name: String,
+            ?email: String,
+            ?first_name: String,
+            ?last_name: String,
             ?return_url: String
           ) -> void
 
           def to_hash: -> {
             type: ModernTreasury::Models::EmbeddableFlowCreateParams::Options::UnionMember2::type_,
+            business_name: String,
+            email: String,
+            first_name: String,
+            last_name: String,
             return_url: String
           }
 
