@@ -173,6 +173,30 @@ module ModernTreasury
           #   @return [Symbol, ModernTreasury::Models::EmbeddableFlowCreateParams::Options::UnionMember2::Type]
           required :type, enum: -> { ModernTreasury::EmbeddableFlowCreateParams::Options::UnionMember2::Type }
 
+          # @!attribute business_name
+          #   Prefills the business's legal name.
+          #
+          #   @return [String, nil]
+          optional :business_name, String
+
+          # @!attribute email
+          #   Prefills the individual's or business's email address.
+          #
+          #   @return [String, nil]
+          optional :email, String
+
+          # @!attribute first_name
+          #   Prefills the individual's first name.
+          #
+          #   @return [String, nil]
+          optional :first_name, String
+
+          # @!attribute last_name
+          #   Prefills the individual's last name.
+          #
+          #   @return [String, nil]
+          optional :last_name, String
+
           # @!attribute return_url
           #   The URL you want your customer redirected to upon completing the flow. This must
           #   be a valid HTTPS URL if set.
@@ -180,12 +204,20 @@ module ModernTreasury
           #   @return [String, nil]
           optional :return_url, String
 
-          # @!method initialize(type:, return_url: nil)
+          # @!method initialize(type:, business_name: nil, email: nil, first_name: nil, last_name: nil, return_url: nil)
           #   Some parameter documentations has been truncated, see
           #   {ModernTreasury::Models::EmbeddableFlowCreateParams::Options::UnionMember2} for
           #   more details.
           #
           #   @param type [Symbol, ModernTreasury::Models::EmbeddableFlowCreateParams::Options::UnionMember2::Type]
+          #
+          #   @param business_name [String] Prefills the business's legal name.
+          #
+          #   @param email [String] Prefills the individual's or business's email address.
+          #
+          #   @param first_name [String] Prefills the individual's first name.
+          #
+          #   @param last_name [String] Prefills the individual's last name.
           #
           #   @param return_url [String] The URL you want your customer redirected to upon completing the flow. This must
 
