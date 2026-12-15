@@ -26,7 +26,9 @@ module ModernTreasury
       attr_reader :child_legal_entity
 
       sig do
-        params(child_legal_entity: ModernTreasury::ChildLegalEntityCreate).void
+        params(
+          child_legal_entity: ModernTreasury::ChildLegalEntityCreate::OrHash
+        ).void
       end
       attr_writer :child_legal_entity
 
@@ -51,7 +53,7 @@ module ModernTreasury
             T::Array[
               ModernTreasury::LegalEntityAssociationInlineCreate::RelationshipType::OrSymbol
             ],
-          child_legal_entity: ModernTreasury::ChildLegalEntityCreate,
+          child_legal_entity: ModernTreasury::ChildLegalEntityCreate::OrHash,
           child_legal_entity_id: String,
           ownership_percentage: T.nilable(Integer),
           title: T.nilable(String)
