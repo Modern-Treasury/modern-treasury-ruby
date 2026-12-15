@@ -163,16 +163,6 @@ module ModernTreasury
       sig { returns(T.nilable(String)) }
       attr_accessor :last_name
 
-      # Do not specify associations under a child legal entity.
-      sig do
-        returns(
-          T.nilable(
-            T::Array[ModernTreasury::LegalEntityAssociationInlineCreate]
-          )
-        )
-      end
-      attr_accessor :legal_entity_associations
-
       # The child legal entity type. Must be individual.
       sig do
         returns(
@@ -383,10 +373,6 @@ module ModernTreasury
             T::Array[ModernTreasury::LegalEntityIndustryClassification::OrHash],
           intended_use: T.nilable(String),
           last_name: T.nilable(String),
-          legal_entity_associations:
-            T.nilable(
-              T::Array[ModernTreasury::LegalEntityAssociationInlineCreate]
-            ),
           legal_entity_type:
             ModernTreasury::ChildLegalEntityCreate::LegalEntityType::OrSymbol,
           legal_structure:
@@ -479,8 +465,6 @@ module ModernTreasury
         intended_use: nil,
         # An individual's last name.
         last_name: nil,
-        # Do not specify associations under a child legal entity.
-        legal_entity_associations: nil,
         # The child legal entity type. Must be individual.
         legal_entity_type: nil,
         # The business's legal structure.
@@ -557,10 +541,6 @@ module ModernTreasury
               T::Array[ModernTreasury::LegalEntityIndustryClassification],
             intended_use: T.nilable(String),
             last_name: T.nilable(String),
-            legal_entity_associations:
-              T.nilable(
-                T::Array[ModernTreasury::LegalEntityAssociationInlineCreate]
-              ),
             legal_entity_type:
               ModernTreasury::ChildLegalEntityCreate::LegalEntityType::OrSymbol,
             legal_structure:
