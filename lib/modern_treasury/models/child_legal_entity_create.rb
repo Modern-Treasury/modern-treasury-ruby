@@ -139,16 +139,6 @@ module ModernTreasury
       #   @return [String, nil]
       optional :last_name, String, nil?: true
 
-      # @!attribute legal_entity_associations
-      #   Do not specify associations under a child legal entity.
-      #
-      #   @return [Array<ModernTreasury::Models::LegalEntityAssociationInlineCreate>, nil]
-      optional :legal_entity_associations,
-               -> {
-                 ModernTreasury::Internal::Type::ArrayOf[ModernTreasury::LegalEntityAssociationInlineCreate]
-               },
-               nil?: true
-
       # @!attribute legal_entity_type
       #   The child legal entity type. Must be individual.
       #
@@ -289,7 +279,7 @@ module ModernTreasury
       #   @return [String, nil]
       optional :website, String, nil?: true
 
-      # @!method initialize(addresses: nil, bank_settings: nil, business_description: nil, business_designation: nil, business_name: nil, citizenship_country: nil, compliance_details: nil, connection_id: nil, country_of_incorporation: nil, date_formed: nil, date_of_birth: nil, documents: nil, doing_business_as_names: nil, email: nil, expected_activity_volume: nil, external_id: nil, first_name: nil, identifications: nil, industry_classifications: nil, intended_use: nil, last_name: nil, legal_entity_associations: nil, legal_entity_type: nil, legal_structure: nil, listed_exchange: nil, metadata: nil, middle_name: nil, operating_jurisdictions: nil, phone_numbers: nil, politically_exposed_person: nil, preferred_name: nil, prefix: nil, primary_social_media_sites: nil, regulators: nil, risk_rating: nil, service_provider_legal_entity_id: nil, suffix: nil, terms_of_use: nil, third_party_verification: nil, third_party_verifications: nil, ticker_symbol: nil, wealth_and_employment_details: nil, website: nil)
+      # @!method initialize(addresses: nil, bank_settings: nil, business_description: nil, business_designation: nil, business_name: nil, citizenship_country: nil, compliance_details: nil, connection_id: nil, country_of_incorporation: nil, date_formed: nil, date_of_birth: nil, documents: nil, doing_business_as_names: nil, email: nil, expected_activity_volume: nil, external_id: nil, first_name: nil, identifications: nil, industry_classifications: nil, intended_use: nil, last_name: nil, legal_entity_type: nil, legal_structure: nil, listed_exchange: nil, metadata: nil, middle_name: nil, operating_jurisdictions: nil, phone_numbers: nil, politically_exposed_person: nil, preferred_name: nil, prefix: nil, primary_social_media_sites: nil, regulators: nil, risk_rating: nil, service_provider_legal_entity_id: nil, suffix: nil, terms_of_use: nil, third_party_verification: nil, third_party_verifications: nil, ticker_symbol: nil, wealth_and_employment_details: nil, website: nil)
       #   Some parameter documentations has been truncated, see
       #   {ModernTreasury::Models::ChildLegalEntityCreate} for more details.
       #
@@ -334,8 +324,6 @@ module ModernTreasury
       #   @param intended_use [String, nil] A description of the intended use of the legal entity.
       #
       #   @param last_name [String, nil] An individual's last name.
-      #
-      #   @param legal_entity_associations [Array<ModernTreasury::Models::LegalEntityAssociationInlineCreate>, nil] Do not specify associations under a child legal entity.
       #
       #   @param legal_entity_type [Symbol, ModernTreasury::Models::ChildLegalEntityCreate::LegalEntityType] The child legal entity type. Must be individual.
       #
