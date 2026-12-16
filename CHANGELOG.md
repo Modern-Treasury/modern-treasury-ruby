@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.36.0](https://github.com/Modern-Treasury/modern-treasury-ruby/compare/v0.35.0...v0.36.0) (2026-12-16)
+
+
+### Features
+
+* OpenAPI Sync: 1 schema (1 modified) ([stainless PR 156](https://github.com/Modern-Treasury/stainless/pull/156)) ([7fb52c4](https://github.com/Modern-Treasury/modern-treasury-ruby/commit/7fb52c46066957e786ecca7a788948364624a4dc))
+* OpenAPI Sync: 2 schemas (2 modified) ([stainless PR 157](https://github.com/Modern-Treasury/stainless/pull/157)) ([df3b0dd](https://github.com/Modern-Treasury/modern-treasury-ruby/commit/df3b0ddccdfafa30f0491ab871dbd176aa4e075d))
+
 ## [0.35.0](https://github.com/Modern-Treasury/modern-treasury-ruby/compare/v0.34.0...v0.35.0) (2026-12-09)
 
 
