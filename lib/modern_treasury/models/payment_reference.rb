@@ -174,6 +174,7 @@ module ModernTreasury
         USBANK_PAYMENT_ID = :usbank_payment_id
         USBANK_PENDING_RTP_PAYMENT_ID = :usbank_pending_rtp_payment_id
         USBANK_POSTED_RTP_PAYMENT_ID = :usbank_posted_rtp_payment_id
+        USBANK_WIRE_APPLICATION_REFERENCE = :usbank_wire_application_reference
         WELLS_FARGO_END_TO_END_ID = :wells_fargo_end_to_end_id
         WELLS_FARGO_PAYMENT_ID = :wells_fargo_payment_id
         WELLS_FARGO_TRACE_NUMBER = :wells_fargo_trace_number

@@ -560,6 +560,11 @@ module ModernTreasury
             :usbank_posted_rtp_payment_id,
             ModernTreasury::PaymentReference::ReferenceNumberType::TaggedSymbol
           )
+        USBANK_WIRE_APPLICATION_REFERENCE =
+          T.let(
+            :usbank_wire_application_reference,
+            ModernTreasury::PaymentReference::ReferenceNumberType::TaggedSymbol
+          )
         WELLS_FARGO_END_TO_END_ID =
           T.let(
             :wells_fargo_end_to_end_id,
